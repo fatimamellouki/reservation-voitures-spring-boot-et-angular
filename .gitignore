@@ -1,0 +1,14 @@
+# Backend
+backend/target/
+backend/.idea/
+backend/*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Général
+.env
+.vscode/
+.idea/
